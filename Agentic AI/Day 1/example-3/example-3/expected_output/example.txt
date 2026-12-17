@@ -1,0 +1,7 @@
+Input: Calculate: 125 * 8
+Agent: The calculated result is 1000.0.
+Trace: classify:calculate -> tool:calculator -> compose_response
+
+Input: Look up the leave policy
+Agent: Illustrative policy: employees receive 18 annual leave days. Verify with HR before acting.
+Trace: classify:lookup -> tool:information_lookup -> compose_response
